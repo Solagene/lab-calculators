@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "Solagene lab calculators: reference formulas"
+message: "If you use these calculators, please cite them and the original method papers."
+type: software
+authors:
+  - name: Solagene
+url: "https://solagene.com/nayancode/tools/"
+repository-code: "https://github.com/Solagene/lab-calculators"
+license: MIT
+version: 1.0.0
